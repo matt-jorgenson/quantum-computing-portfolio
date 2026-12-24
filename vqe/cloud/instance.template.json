@@ -1,0 +1,5 @@
+{
+  "instanceType": "ml.m5.large",
+  "volumeSizeInGb": 30,
+  "instanceCount": 1
+}

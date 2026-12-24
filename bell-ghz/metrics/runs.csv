@@ -1,0 +1,9 @@
+timestamp,run_id,provider,backend,experiment,variant,shots,noise_p,bitstring_counts
+2026-03-22T03:19:50.460315,2026-03-22T03:19:50.460315_qiskit_bell_ideal,qiskit,aer_simulator,bell,ideal,2000,0.0,"{""00"": 969, ""11"": 1031}"
+2026-03-22T03:19:50.465328,2026-03-22T03:19:50.465328_qiskit_bell_noisy,qiskit,aer_simulator,bell,noisy,2000,0.05,"{""11"": 973, ""00"": 985, ""01"": 21, ""10"": 21}"
+2026-03-22T03:19:50.470895,2026-03-22T03:19:50.470895_qiskit_ghz_ideal,qiskit,aer_simulator,ghz,ideal,2000,0.0,"{""000"": 966, ""111"": 1034}"
+2026-03-22T03:19:50.470895,2026-03-22T03:19:50.470895_qiskit_ghz_noisy,qiskit,aer_simulator,ghz,noisy,2000,0.05,"{""000"": 946, ""111"": 922, ""001"": 42, ""110"": 39, ""100"": 14, ""010"": 12, ""101"": 16, ""011"": 9}"
+2026-03-22T03:19:50.500285,2026-03-22T03:19:50.500285_braket_bell_ideal,braket,local_simulator,bell,ideal,2000,0.0,"{""00"": 985, ""11"": 1014}"
+2026-03-22T03:19:50.500285,2026-03-22T03:19:50.500285_braket_bell_noisy,braket,local_simulator,bell,noisy,2000,0.05,"{""00"": 960, ""11"": 989}"
+2026-03-22T03:19:50.583633,2026-03-22T03:19:50.583633_braket_ghz_ideal,braket,local_simulator,ghz,ideal,2000,0.0,"{""111"": 997, ""000"": 1002}"
+2026-03-22T03:19:50.583633,2026-03-22T03:19:50.583633_braket_ghz_noisy,braket,local_simulator,ghz,noisy,2000,0.05,"{""111"": 959, ""000"": 965}"

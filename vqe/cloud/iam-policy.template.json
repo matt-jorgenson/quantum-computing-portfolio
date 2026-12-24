@@ -1,0 +1,46 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "BraketAccess",
+      "Effect": "Allow",
+      "Action": [
+        "braket:CreateJob",
+        "braket:GetJob",
+        "braket:CancelJob",
+        "braket:GetDevice",
+        "braket:CreateQuantumTask",
+        "braket:GetQuantumTask",
+        "braket:CancelQuantumTask"
+      ],
+      "Resource": "*"
+    },
+    {
+      "Sid": "ProjectS3Access",
+      "Effect": "Allow",
+      "Action": ["s3:GetObject", "s3:PutObject", "s3:ListBucket"],
+      "Resource": [
+        "arn:aws:s3:::<S3_BUCKET>",
+        "arn:aws:s3:::<S3_BUCKET>/<S3_PREFIX>/*"
+      ]
+    },
+    {
+      "Sid": "CloudWatchLogs",
+      "Effect": "Allow",
+      "Action": ["logs:CreateLogGroup", "logs:CreateLogStream", "logs:PutLogEvents"],
+      "Resource": "*"
+    },
+    {
+      "Sid": "ECRPull",
+      "Effect": "Allow",
+      "Action": [
+        "ecr:GetAuthorizationToken",
+        "ecr:BatchCheckLayerAvailability",
+        "ecr:GetDownloadUrlForLayer",
+        "ecr:BatchGetImage"
+      ],
+      "Resource": "*"
+    }
+  ]
+}
+

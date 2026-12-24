@@ -1,0 +1,18 @@
+﻿Initial parameters: [ 2.99519297 -0.7527524   2.65933452 -1.49733066]
+
+=== VQE Benchmark Results ===
+
+Qiskit Aer
+  success       : True
+  final energy  : -1.85727503 Ha
+  iterations    : 200
+  evaluations   : 94
+  runtime (s)   : 0.0831
+
+Braket LocalSimulator
+  success       : True
+  final energy  : -1.85727503 Ha
+  iterations    : 200
+  evaluations   : 58
+  runtime (s)   : 0.2481
+

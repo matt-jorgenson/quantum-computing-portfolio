@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.aws/
+
+# Local/cloud outputs that may contain account-specific task metadata.
+*.zip
+*.tar.gz
+cloud/filled/
+results/vqe_hybrid_results.json

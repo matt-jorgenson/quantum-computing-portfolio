@@ -1,0 +1,126 @@
+[
+  {
+    "method": "COBYLA",
+    "initial_parameters": [
+      2.9951929700537034,
+      -0.7527523974621873,
+      2.6593345173047815,
+      -1.4973306609701598
+    ],
+    "results": {
+      "qiskit": {
+        "framework": "Qiskit Aer",
+        "method": "COBYLA",
+        "final_energy": -1.8572750290099358,
+        "success": true,
+        "iterations": 200,
+        "evaluations": 94,
+        "runtime_seconds": 0.084338300046511,
+        "message": "Return from COBYLA because the trust region radius reaches its lower bound."
+      },
+      "braket": {
+        "framework": "Braket LocalSimulator",
+        "method": "COBYLA",
+        "final_energy": -1.857275029793577,
+        "success": true,
+        "iterations": 200,
+        "evaluations": 58,
+        "runtime_seconds": 0.23538470000494272,
+        "message": "Return from COBYLA because the trust region radius reaches its lower bound."
+      }
+    }
+  },
+  {
+    "method": "Nelder-Mead",
+    "initial_parameters": [
+      2.9951929700537034,
+      -0.7527523974621873,
+      2.6593345173047815,
+      -1.4973306609701598
+    ],
+    "results": {
+      "qiskit": {
+        "framework": "Qiskit Aer",
+        "method": "Nelder-Mead",
+        "final_energy": -1.857275029806953,
+        "success": true,
+        "iterations": 104,
+        "evaluations": 183,
+        "runtime_seconds": 0.0334644999820739,
+        "message": "Optimization terminated successfully."
+      },
+      "braket": {
+        "framework": "Braket LocalSimulator",
+        "method": "Nelder-Mead",
+        "final_energy": -1.8572750300615968,
+        "success": true,
+        "iterations": 80,
+        "evaluations": 145,
+        "runtime_seconds": 0.4699329000432044,
+        "message": "Optimization terminated successfully."
+      }
+    }
+  },
+  {
+    "method": "Powell",
+    "initial_parameters": [
+      2.9951929700537034,
+      -0.7527523974621873,
+      2.6593345173047815,
+      -1.4973306609701598
+    ],
+    "results": {
+      "qiskit": {
+        "framework": "Qiskit Aer",
+        "method": "Powell",
+        "final_energy": -1.8572678324541543,
+        "success": true,
+        "iterations": 7,
+        "evaluations": 284,
+        "runtime_seconds": 0.05101259995717555,
+        "message": "Optimization terminated successfully."
+      },
+      "braket": {
+        "framework": "Braket LocalSimulator",
+        "method": "Powell",
+        "final_energy": -1.8572749813501863,
+        "success": true,
+        "iterations": 3,
+        "evaluations": 116,
+        "runtime_seconds": 0.3733994999784045,
+        "message": "Optimization terminated successfully."
+      }
+    }
+  },
+  {
+    "method": "L-BFGS-B",
+    "initial_parameters": [
+      2.9951929700537034,
+      -0.7527523974621873,
+      2.6593345173047815,
+      -1.4973306609701598
+    ],
+    "results": {
+      "qiskit": {
+        "framework": "Qiskit Aer",
+        "method": "L-BFGS-B",
+        "final_energy": -1.8572750302016263,
+        "success": true,
+        "iterations": 17,
+        "evaluations": 135,
+        "runtime_seconds": 0.036031799972988665,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "braket": {
+        "framework": "Braket LocalSimulator",
+        "method": "L-BFGS-B",
+        "final_energy": -1.8572750301972283,
+        "success": true,
+        "iterations": 8,
+        "evaluations": 45,
+        "runtime_seconds": 0.1516880999552086,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      }
+    }
+  }
+]

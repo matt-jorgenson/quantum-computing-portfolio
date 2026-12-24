@@ -1,0 +1,9 @@
+{
+  "scriptModeConfig": {
+    "entryPoint": "vqe_braket_hybrid.py",
+    "s3Uri": "s3://<S3_BUCKET>/<S3_PREFIX>/source/vqe_job.tar.gz"
+  },
+  "containerImage": {
+    "uri": "<BRAKET_CONTAINER_IMAGE_URI>"
+  }
+}
